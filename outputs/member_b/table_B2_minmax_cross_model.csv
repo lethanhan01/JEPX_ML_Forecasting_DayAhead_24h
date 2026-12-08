@@ -1,0 +1,6 @@
+Model,P2_Val_MAE,P2_Test_MAE,P2_Test_RMSE,P2_Bias,P2_Spike_MAE,P2_FSS_Day_pct,Best_Scaler_V9_Ref,Delta_MAE_vs_Best,Fit_Time_s
+M1_Ridge,2.59,2.945,4.029,0.447,3.738,16.2,P1_Standard (Affine-invariant),0.0,0.05
+M2_KNN,3.03,4.659,5.813,-3.448,7.33,-32.5,P3_Robust (Best Test) / P4_YJ (Best Val),1.302,0.03
+M3_SVR,2.611,2.882,3.883,-0.388,3.898,18.0,P2_MinMax (Chính là tốt nhất!),-0.0,7.31
+M4_RF,2.514,2.909,4.129,-0.212,3.948,17.2,P2_MinMax (Bất biến cây),0.0,7.37
+M5_LGBM,2.513,2.826,3.931,-0.073,3.772,19.6,P5_Decimal (Test) / P2_MinMax (Best Val),0.013,0.83

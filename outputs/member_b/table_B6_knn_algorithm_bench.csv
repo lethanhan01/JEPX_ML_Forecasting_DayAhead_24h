@@ -1,0 +1,4 @@
+Algorithm,Train_N,Dim,Fit_Time_ms,Inf_Time_1000_ms,Inf_Time_per_Sample_ms,Max_Diff_vs_Brute
+brute,75360,26,14.52,346.02,0.346,0.0
+kd_tree,75360,26,729.53,55.84,0.0558,0.0
+ball_tree,75360,26,434.12,283.7,0.2837,0.0

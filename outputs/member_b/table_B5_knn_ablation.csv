@@ -1,0 +1,21 @@
+Feature_Subset,Num_Features,Scaler,Val_MAE,Test_MAE,Test_Bias
+1. Lag 48 Only (1),1,P2_MinMax,3.282,3.927,-0.451
+1. Lag 48 Only (1),1,P3_Robust,3.282,3.926,-0.451
+1. Lag 48 Only (1),1,P4_YeoJohnson,3.283,3.927,-0.451
+1. Lag 48 Only (1),1,P5_Decimal,3.282,3.927,-0.451
+2. + Calendar (9),9,P2_MinMax,3.214,4.03,-2.5
+2. + Calendar (9),9,P3_Robust,2.921,3.363,-0.355
+2. + Calendar (9),9,P4_YeoJohnson,2.913,3.38,-0.376
+2. + Calendar (9),9,P5_Decimal,3.214,4.03,-2.5
+3. + Past Lags (12),12,P2_MinMax,3.287,4.604,-3.585
+3. + Past Lags (12),12,P3_Robust,2.824,3.145,-0.45
+3. + Past Lags (12),12,P4_YeoJohnson,2.846,3.199,-0.463
+3. + Past Lags (12),12,P5_Decimal,3.287,4.604,-3.585
+4. + Rolling Stats (19),19,P2_MinMax,3.125,4.478,-3.411
+4. + Rolling Stats (19),19,P3_Robust,2.96,3.133,-0.735
+4. + Rolling Stats (19),19,P4_YeoJohnson,3.08,3.093,-0.197
+4. + Rolling Stats (19),19,P5_Decimal,3.19,3.614,-0.764
+5. Full 26 Features,26,P2_MinMax,3.03,4.659,-3.448
+5. Full 26 Features,26,P3_Robust,2.997,3.357,-0.734
+5. Full 26 Features,26,P4_YeoJohnson,2.879,3.401,-0.362
+5. Full 26 Features,26,P5_Decimal,3.598,4.06,-2.283

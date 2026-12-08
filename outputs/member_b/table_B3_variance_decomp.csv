@@ -1,0 +1,6 @@
+Scaler,Total_Var,Cont16_Var,Cont16_Share_pct,Cyc6_Share_pct,Bin4_Share_pct,Global_Cont_pct,Local30NN_Cont_pct,Local30NN_Cyc_pct,Local30NN_Bin_pct,Var_lag48,Ratio_SinPeriod_vs_Lag48
+P1_Standard,19.544,16.0,81.9,15.3,2.8,81.8,73.9,22.4,3.6,1.0,0.5
+P2_MinMax,3.746,0.202,5.4,80.0,14.6,5.4,82.3,17.5,0.2,0.0067,74.6
+P3_Robust,26.183,22.639,86.5,11.4,2.1,86.4,74.8,21.3,3.8,1.28153,0.4
+P4_YeoJohnson,19.544,16.0,81.9,15.3,2.8,81.9,76.0,19.9,4.1,1.0,0.5
+P5_Decimal,9.382,5.837,62.2,31.9,5.8,62.3,76.1,20.5,3.4,0.0067,74.6

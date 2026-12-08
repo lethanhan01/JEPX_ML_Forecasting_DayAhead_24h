@@ -1,0 +1,12 @@
+# Virtual environments
+.venv/
+venv/
+
+# Local dataset files (large CSVs)
+jepxSpot.csv
+intradaySpotPrice.csv
+
+# Python & Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
